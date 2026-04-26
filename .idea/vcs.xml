@@ -4,6 +4,7 @@
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/ActividadGuiada" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/HyruleKingdom" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Pokedex" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/UmbrellaProtocol" vcs="Git" />
   </component>
 </project>
